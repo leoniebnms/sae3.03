@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Achetée. Oubliée. Jetée. – Le gaspillage alimentaire</title>
+  <meta name="description" content="Site de sensibilisation au gaspillage alimentaire des 18-25 ans : quiz, chiffres clés et conseils anti-gaspi. Données ADEME, qqf.fr, agriculture.gouv.fr.">
+  <link rel="preload" href="fonts/lexend-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/candal-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<main>
+
+  <!-- ============ SECTION 1 – LE RÉFRIGÉRATEUR ============ -->
+  <section class="s s1" id="frigo" aria-label="Introduction">
+    <div class="s1__floor" aria-hidden="true"></div>
+    <a class="s1__logo" href="https://www.ademe.fr" target="_blank" rel="noopener"><img src="img/logo_rf_ademe.webp" alt="République française – ADEME, Agence de la transition écologique" width="700" height="302"></a>
+    <div class="s1__arrow" aria-hidden="true">
+      <span>Scrolle</span>
+      <svg viewBox="0 0 24 40" width="24" height="40"><path d="M12 2v32M3 25l9 10 9-10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="s1__inner">
+      <div class="s1__text">
+        <h1 class="h-hero">Achetée. Oubliée. Jetée.</h1>
+        <p class="s1__lead">Je suis une tomate et je ne suis pas la seule à finir comme ça.</p>
+        <p class="s1__hint">Scrolle pour ouvrir le frigo.</p>
+      </div>
+      <div class="fridge" aria-hidden="true">
+        <img class="fridge__shadow" src="img/frigo_ombre.webp" alt="">
+        <div class="fridge__box">
+          <img class="fridge__body" src="img/frigo_corps.webp" alt="">
+          <div class="fridge__glow"></div>
+          <img class="fridge__door-open" src="img/frigo_porte_ouverte.webp" alt="">
+          <img class="fridge__door" src="img/frigo_porte.webp" alt="">
+        </div>
+        <p class="bubble bubble--right fridge__bubble">Tu m’as achetée mardi, tu te souviens ?</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 2 – LE QUIZ ============ -->
+  <section class="s s2" id="quiz" aria-labelledby="quiz-title">
+    <div class="wrap">
+      <div class="quiz">
+        <header class="quiz__head">
+          <h2 class="h2" id="quiz-title">Et toi ? Quel type de gaspilleur es-tu ?</h2>
+          <p class="sub">Trois questions sur tes habitudes.</p>
+        </header>
+
+        <div class="quiz__rail" aria-hidden="true">
+          <div class="quiz__line"></div>
+          <div class="quiz__marker"><img src="img/t_reflechit.webp" alt=""></div>
+        </div>
+
+        <div class="quiz__main">
+          <p class="quiz__progress" aria-live="polite"><span class="quiz__step">Question 1</span> / 3</p>
+          <div class="quiz__window">
+            <div class="quiz__track">
+
+              <fieldset class="q-card" data-q="0">
+                <legend class="q-card__title">Avant de faire tes courses, tu...</legend>
+                <button type="button" class="opt" data-points="2" aria-pressed="false">regardes ton frigo, réfléchis à tes plats de la semaine et fais une liste</button>
+                <button type="button" class="opt" data-points="1" aria-pressed="false">fais une liste mais sans regarder ton frigo</button>
+                <button type="button" class="opt" data-points="0" aria-pressed="false">pars sans liste et achètes ce qui te fait envie</button>
+              </fieldset>
+
+              <fieldset class="q-card" data-q="1">
+                <legend class="q-card__title">Ton paquet de pâtes a dépassé sa date « à consommer de préférence avant » hier, tu...</legend>
+                <button type="button" class="opt" data-points="2" aria-pressed="false">le manges, cette date n’est pas une limite</button>
+                <button type="button" class="opt" data-points="1" aria-pressed="false">hésites donc tu le laisses dans le placard jusqu’à ce qu’il soit vraiment périmé</button>
+                <button type="button" class="opt" data-points="0" aria-pressed="false">le jettes à la poubelle direct</button>
+              </fieldset>
+
+              <fieldset class="q-card" data-q="2">
+                <legend class="q-card__title">Il reste des légumes un peu flétris au fond du frigo, tu…</legend>
+                <button type="button" class="opt" data-points="2" aria-pressed="false">les cuisines ce soir, en soupe ou en poêlée</button>
+                <button type="button" class="opt" data-points="1" aria-pressed="false">les laisses au frigo, tu verras demain</button>
+                <button type="button" class="opt" data-points="0" aria-pressed="false">les jettes, ils ne donnent plus envie</button>
+              </fieldset>
+
+            </div>
+          </div>
+
+          <div class="quiz__nav">
+            <button type="button" class="btn btn--ghost quiz__prev" disabled>← Précédente</button>
+            <button type="button" class="btn quiz__next" disabled>Question suivante →</button>
+          </div>
+          <p class="quiz__lock" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 3 – PODIUM / PERSONNAGE / TOMATE ============ -->
+  <section class="s s3" id="resultat" aria-label="Ton résultat">
+    <div class="wrap s3__inner">
+      <div class="podium s3__podium">
+        <img class="podium__img" src="img/podium.webp" alt="">
+        <img class="s3__perso" src="img/perso_lunettes.webp" alt="">
+      </div>
+      <div class="s3__right">
+        <div class="pop s3__pop">
+          <p class="bubble bubble--right s3__bubble">Bravo, tu es un pro de l'anti-gaspi !</p>
+          <img class="pop__tomato s3__tomato" src="img/t_saute.webp" alt="">
+        </div>
+        <p class="s3__text">Ton frigo est bien rangé, rien ne se perd. Tu peux montrer l'exemple.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 4 – LE SAVAIS-TU ? ============ -->
+  <section class="s s4" id="savais" aria-labelledby="savais-title">
+    <div class="wrap s4__inner">
+      <div class="pop s4__pop">
+        <img class="pop__tomato s4__tomato" src="img/t_bras_croises.webp" alt="">
+        <div class="s4__right">
+          <p class="bubble bubble--left s4__bubble">Je ne suis qu'une tomate mais multipliée par toute la France, ça change tout.</p>
+          <h2 class="h-display s4__title" id="savais-title">Le savais-tu ?</h2>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 5 – 8,7 MILLIONS DE TONNES ============ -->
+  <section class="s s5" id="tonnes" aria-label="8,7 millions de tonnes">
+    <div class="s5__stage">
+      <div class="s5__text">
+        <div class="pop s5__pop">
+          <p class="bubble bubble--right">C'est toute la nourriture jetée en France en 2020</p>
+          <img class="pop__tomato s5__tomato" src="img/t_fache.webp" alt="">
+        </div>
+        <p class="s5__para">Et quelque part, dans ce tas, il y a ta poubelle.</p>
+      </div>
+      <div class="pile" aria-hidden="true"></div>
+      <h2 class="s5__title"><span class="s5__num">8,7</span><span class="s5__unit">MILLIONS<br>DE TONNES</span></h2>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 6 – 25 KG / AN / FRANÇAIS ============ -->
+  <section class="s s6" id="kilos" aria-label="25 kg par an et par Français">
+    <div class="s6__stage wrap">
+      <div class="s6__top">
+        <div class="pop s6__pop">
+          <p class="bubble bubble--right">Ce qui équivaut à 250 tomates jetées !</p>
+          <img class="pop__tomato s6__tomato" src="img/t_timide.webp" alt="">
+        </div>
+      </div>
+      <div class="s6__mid">
+        <div class="tgrid" role="img" aria-label="250 tomates"></div>
+        <img class="s6__ticket" src="img/ticket.webp" alt="Ticket de caisse : nourriture 25 kg, durée 1 an, total 100 €, payé par toi">
+      </div>
+      <h2 class="h-display s6__title">=25 kg/an<br>/Français</h2>
+    </div>
+  </section>
+
+  <!-- ============ SECTIONS 7 + 8 – 43 % / IMMEUBLE → DU CHAMP À L'ASSIETTE ============ -->
+  <section class="s s78" id="chaine" aria-label="43 % des déchets viennent de la maison, puis du champ à l'assiette">
+    <div class="stage">
+
+      <!-- Monde illustré (caméra) -->
+      <div class="world">
+        <div class="world__band"></div>
+
+        <div class="step step--prod">
+          <img src="img/plante.webp" alt="Champ">
+          <p class="step__pct"><b>22%</b><span>Production</span></p>
+        </div>
+        <div class="step step--transfo">
+          <img src="img/usine.webp" alt="Usine">
+          <p class="step__pct"><b>14%</b><span>Transformation</span></p>
+        </div>
+        <div class="step step--distri">
+          <img src="img/camion.webp" alt="Camion">
+          <p class="step__pct"><b>12%</b><span>Distribution</span></p>
+        </div>
+        <div class="step step--conso">
+          <div class="bldg">
+            <div class="bldg__wins"></div>
+            <img class="bldg__img" src="img/immeuble.webp" alt="Immeuble de 100 fenêtres">
+          </div>
+          <p class="step__pct"><b>52%</b><span>Consommation</span></p>
+        </div>
+      </div>
+
+      <!-- Interface section 7 -->
+      <div class="ui7">
+        <div class="ui7__pop">
+          <p class="bubble bubble--right">Et tu n'es pas la seule personne à m'oublier !</p>
+          <img class="ui7__tomato" src="img/t_fache.webp" alt="">
+        </div>
+        <p class="ui7__stat"><span class="ui7__big"><span class="ui7__val">0</span>%</span> des déchets alimentaires viennent de la maison. Seulement 8 % viennent des magasins.</p>
+        <div class="slider">
+          <input type="range" id="range43" min="0" max="43" step="1" value="0" aria-label="Part des déchets alimentaires produits à la maison" aria-valuetext="0 %">
+          <label for="range43" class="slider__hint">Glisse pour savoir</label>
+        </div>
+      </div>
+
+      <!-- Interface section 8 -->
+      <div class="ui8">
+        <h2 class="h2 ui8__title">Du champ à l’assiette, c’est à la fin qu’on jette le plus.</h2>
+        <div class="ui8__pop">
+          <p class="bubble bubble--right">Le champ, l’usine, le camion … j’ai survécu à tout. Sauf à toi.</p>
+          <img src="img/t_timide.webp" alt="">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ SECTION 9 – GAZ À EFFET DE SERRE ============ -->
+  <section class="s s9" id="ges" aria-labelledby="ges-title">
+    <div class="wrap">
+      <h2 class="h2" id="ges-title">Produire, transformer et transporter la nourriture émettent des gaz à effet de serre.</h2>
+      <div class="s9__row">
+        <p class="s9__text">L’alimentation est le 3e secteur à émettre le plus de gaz à effet de serre.</p>
+        <div class="s9__pop">
+          <p class="bubble bubble--right s9__bubble">Jeter, c’est polluer pour rien !</p>
+          <img src="img/t_reflechit.webp" alt="">
+        </div>
+      </div>
+      <div class="podium s9__podium">
+        <img class="podium__img" src="img/podium.webp" alt="">
+        <img class="s9__item s9__bldg" src="img/immeuble_petit.webp" alt="Logement">
+        <img class="s9__item s9__car" src="img/voiture.webp" alt="Transports">
+        <img class="s9__item s9__tom" src="img/t_simple.webp" alt="Alimentation">
+        <p class="podium__lbl podium__lbl--l"><b>23%</b><span>Logement</span></p>
+        <p class="podium__lbl podium__lbl--c"><b>30%</b><span>Transports</span></p>
+        <p class="podium__lbl podium__lbl--r"><b>22%</b><span>Alimentation</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 10 – DDM / DLC ============ -->
+  <section class="s s10" id="conseil-1" aria-labelledby="conseils-title">
+    <div class="wrap">
+      <h2 class="h-display h-conseils" id="conseils-title">Quelques petits conseils</h2>
+      <p class="sub sub--navy">Applique ces conseils et ton portefeuille te remerciera.</p>
+
+      <div class="tip">
+        <div class="tip__text">
+          <h3 class="tip__title"><span class="tip__num">01</span><span>Lis bien l'étiquette d'un produit avant de le jeter</span></h3>
+          <p class="tip__strong">Tu ranges tes courses. En les rangeant, tu tombes sur deux produits qui ont dépassé leur date de trois jours.</p>
+          <div class="tip__pop">
+            <img src="img/t_saute.webp" alt="">
+            <p class="bubble bubble--left">Eh oui, il existe une différence entre ces deux dates !</p>
+          </div>
+        </div>
+        <div class="labels-wrap">
+          <div class="labels">
+            <div class="label-col">
+              <img class="label-col__img label-col__img--pates" src="img/paquet_pates.webp" alt="Paquet de pâtes">
+              <button type="button" class="flip flip--ddm" aria-pressed="false" aria-label="Étiquette DDM : à consommer de préférence avant le 10/12. Cliquer pour retourner.">
+                <span class="flip__inner">
+                  <span class="flip__face flip__front">
+                    <span class="flip__kind">DDM</span>
+                    <span class="flip__date">À consommer de préférence avant le 10/12</span>
+                    <span class="flip__q">Encore bon ?</span>
+                  </span>
+                  <span class="flip__face flip__back flip__back--ok">Encore bon</span>
+                </span>
+              </button>
+            </div>
+            <div class="label-col">
+              <img class="label-col__img label-col__img--yaourt" src="img/yaourt_traits.webp" alt="Pot de yaourt">
+              <button type="button" class="flip flip--dlc" aria-pressed="false" aria-label="Étiquette DLC : à consommer jusqu'au 10/12. Cliquer pour retourner.">
+                <span class="flip__inner">
+                  <span class="flip__face flip__front">
+                    <span class="flip__kind">DLC</span>
+                    <span class="flip__date">À consommer jusqu'au 10/12</span>
+                    <span class="flip__q">Encore bon ?</span>
+                  </span>
+                  <span class="flip__face flip__back flip__back--ko">Plus bon</span>
+                </span>
+              </button>
+            </div>
+          </div>
+          <p class="tip__p tip__p--center">Avant de jeter, lis l'étiquette.<br>Clique dessus : encore bon, ou pas ?</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 11 – LISTE DE COURSES ============ -->
+  <section class="s s11" id="conseil-2" aria-labelledby="tip2-title">
+    <div class="wrap">
+      <h3 class="tip__title tip__title--light" id="tip2-title"><span class="tip__num">02</span><span>Prépare ta liste de courses avant de partir</span></h3>
+      <div class="s11__grid">
+        <div class="s11__left">
+        <div class="s11__scene">
+          <div class="notebook">
+            <img src="img/liste.webp" alt="">
+            <img class="nb-tick" data-tick="tomate" src="img/coche.webp" alt="">
+            <img class="nb-tick" data-tick="fromage" src="img/coche.webp" alt="">
+            <img class="nb-tick" data-tick="yaourt" src="img/coche.webp" alt="">
+            <ul class="notebook__items" aria-label="Liste de courses">
+              <li class="nb-item" data-item="tomate"><span class="nb-item__label">Tomate</span><span class="sr-only nb-item__state">non cochée</span></li>
+              <li class="nb-item" data-item="fromage"><span class="nb-item__label">Fromage</span><span class="sr-only nb-item__state">non cochée</span></li>
+              <li class="nb-item" data-item="yaourt"><span class="nb-item__label">Yaourt</span><span class="sr-only nb-item__state">non cochée</span></li>
+            </ul>
+          </div>
+          <div class="cart">
+            <img class="cart__img" src="img/caddie.webp" alt="Caddie">
+            <div class="cart__slots">
+              <img class="cart__slot" data-slot="fromage" src="img/fromage.webp" alt="Fromage dans le caddie">
+              <img class="cart__slot" data-slot="tomate" src="img/t_simple.webp" alt="Tomate dans le caddie">
+              <img class="cart__slot" data-slot="yaourt" src="img/yaourt.webp" alt="Yaourt dans le caddie">
+            </div>
+          </div>
+          <div class="foods">
+            <button type="button" class="food food--fromage" data-item="fromage" aria-label="Ajouter le fromage au caddie"><img src="img/fromage.webp" alt=""></button>
+            <button type="button" class="food food--tomate" data-item="tomate" aria-label="Ajouter la tomate au caddie"><img src="img/t_simple.webp" alt=""></button>
+            <button type="button" class="food food--yaourt" data-item="yaourt" aria-label="Ajouter le yaourt au caddie"><img src="img/yaourt.webp" alt=""></button>
+          </div>
+        </div>
+          <p class="tip__p tip__p--center s11__hint">Clique sur un ingrédient pour qu'il se mette dans le caddie.</p>
+        </div>
+        <div class="s11__text">
+          <p class="tip__strong">Avant de sortir, tu fais ta liste : seulement ce que tu vas vraiment cuisiner.</p>
+          <div class="tip__pop tip__pop--r">
+            <p class="bubble bubble--right">Pas sur la liste ?<br>Pas dans le caddie.</p>
+            <img src="img/t_bras_croises.webp" alt="">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 12 – LE FRIGO DES BONNES AFFAIRES ============ -->
+  <section class="s s12" id="conseil-3" aria-labelledby="tip3-title">
+    <div class="wrap s12__grid">
+      <div class="s12__text">
+        <h3 class="tip__title tip__title--navy rv" id="tip3-title"><span class="tip__num">03</span><span>Le frigo des<br>bonnes affaires</span></h3>
+        <p class="tip__strong tip__strong--coral rv">Au fond du magasin, un frigo spécial : les invendus du jour, encore parfaitement bons.</p>
+        <div class="tip__pop rv">
+          <img src="img/t_marche.webp" alt="">
+          <p class="bubble bubble--left">Tu économises et ces produits ne finissent pas à la poubelle.</p>
+        </div>
+      </div>
+      <div class="s12__scene" aria-hidden="true">
+        <img class="s12__fridge" src="img/frigo_magasin.webp" alt="">
+        <img class="s12__basket" src="img/panier.webp" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 13 – ON RECOMMENCE ============ -->
+  <section class="s s13" id="recommence" aria-labelledby="again-title">
+    <div class="s13__floor" aria-hidden="true"></div>
+    <div class="wrap">
+      <h2 class="h2 h2--light" id="again-title">Allez, viens, on recommence l’histoire,<br>mais cette fois-ci tu m’as vue !</h2>
+      <div class="s13__scene">
+        <p class="bubble bubble--right s13__bubble">Alors, on mange<br>quoi ce soir ?</p>
+        <div class="s13__fridge">
+          <img src="img/frigo_ouvert_sans_tomate.webp" alt="Frigo ouvert">
+          <img class="s13__tomato" src="img/tomate_frigo.webp" alt="La tomate, bien rangée dans le bac à légumes">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 14 – MESSAGE FINAL ============ -->
+  <section class="s s14" id="final" aria-labelledby="final-title">
+    <div class="wrap s14__grid">
+      <div class="s14__text">
+        <h2 class="h2 s14__title" id="final-title">Ce que tu jettes, tu le paies deux fois : avec ton argent et avec ta planète</h2>
+        <p class="s14__sub">Ce que tu cuisines, tu en profites</p>
+      </div>
+      <div class="s14__scene">
+        <p class="bubble bubble--down s14__bubble">Merci de ne pas m’avoir oubliée !</p>
+        <img class="s14__plate" src="img/pates_assiette.webp" alt="Une assiette de pâtes à la sauce tomate">
+      </div>
+    </div>
+    <button type="button" class="totop" aria-label="Remonter tout en haut de la page">
+      <svg viewBox="0 0 24 32" aria-hidden="true"><path d="M12 30V4M3 13l9-10 9 10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__inner">
+    <div class="foot__brand">
+      <a href="https://www.ademe.fr" target="_blank" rel="noopener" class="foot__logo"><img src="img/logo_rf_ademe.webp" alt="République française – ADEME, Agence de la transition écologique" width="700" height="302" loading="lazy"></a>
+      <p class="foot__claim">Ce que tu jettes, tu le paies deux fois : avec ton argent et avec ta planète.</p>
+    </div>
+    <nav class="foot__col" aria-labelledby="foot-sources">
+      <h2 class="foot__title" id="foot-sources">Sources des données</h2>
+      <ul>
+        <li><a href="https://www.ademe.fr/les-defis-de-la-transition/bioeconomie-agriculture-alimentation-forets/" target="_blank" rel="noopener">ADEME – Bioéconomie, agriculture, alimentation, forêts</a></li>
+        <li><a href="https://agriculture.gouv.fr/gaspillage-alimentaire-des-nouvelles-donnees-pour-la-france" target="_blank" rel="noopener">Ministère de l'Agriculture – Gaspillage alimentaire : des nouvelles données pour la France</a></li>
+        <li><a href="https://www.statistiques.developpement-durable.gouv.fr/dechets-et-gaspillage-alimentaires-en-france-en-2024-le-gaspillage-domicile-toujours-preponderant" target="_blank" rel="noopener">SDES – Déchets et gaspillage alimentaires en France en 2024</a></li>
+        <li><a href="https://www.qqf.fr" target="_blank" rel="noopener">qqf.fr</a></li>
+      </ul>
+    </nav>
+    <div class="foot__col">
+      <h2 class="foot__title">Le projet</h2>
+      <ul>
+        <li>SAÉ 3.Crea.03 – BUT MMI, IUT du Limousin</li>
+        <li>Charline Gautier &amp; Léonie Beau-Nimis</li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="foot__copy">© 2026 Charline Gautier &amp; Léonie Beau-Nimis – Projet étudiant réalisé dans le cadre d'un appel à projets pédagogique avec l'ADEME. Illustrations originales.</p>
+</footer>
+
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
