@@ -329,6 +329,20 @@ input[type="range"]:active::-webkit-slider-thumb { transform: scale(1.12); }
    ========================================================= */
 .s10 { background: var(--coral); min-height: 100vh; display: grid; align-items: center; padding: 6vh 0; }
 .h-conseils { font-size: clamp(2.2rem, 5vw, 4.2rem); }
+.h-conseils + .sub { margin-top: 1.6rem; }
+@media (max-width: 768px) {
+  .h-conseils + .sub { margin-top: 1.1rem; }
+  /* Podium GES : libellés plus petits pour rester dans les marches */
+  .podium__lbl b { font-size: 1rem; }
+  .podium__lbl span { font-size: .7rem; margin-top: 0; letter-spacing: -.01em; }
+  .podium__lbl--l { top: 47%; } .podium__lbl--c { top: 20%; } .podium__lbl--r { top: 61%; }
+  /* Liste de courses : mots plus petits pour rester sur le carnet */
+  .notebook .nb-item__label { font-size: .8rem; }
+  .notebook .nb-item:nth-child(1) { left: 33%; } .notebook .nb-item:nth-child(2) { left: 36%; } .notebook .nb-item:nth-child(3) { left: 40%; }
+}
+@media (max-width: 380px) {
+  .podium__lbl span { font-size: .64rem; letter-spacing: -.02em; }
+}
 .tip { display: grid; grid-template-columns: 1fr 1.1fr; gap: 4vw; align-items: center; margin-top: 5vh; }
 .tip__title { display: flex; align-items: center; gap: 1rem; font-weight: 700; font-size: clamp(1.3rem, 2.2vw, 1.9rem); color: var(--white); line-height: 1.15; }
 .tip__title--navy { color: var(--navy); }
